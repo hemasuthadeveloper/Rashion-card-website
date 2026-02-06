@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ration Card Services Portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- INTER FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: #eef2f6;
+    }
+
+/* HEADER */
+.header {
+  background: #F7FAFC;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  box-shadow: 0 10px 8px rgba(38, 37, 37, 0.12);
+}
+
+/* LOGO */
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2f3a8f;
+}
+
+/* NAV */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+ font-size: 19px;
+}
+
+.login-btn {
+  background: #2f3a8f;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      background-image: url("hero image.jpg");
+      background-size: cover;
+      background-position: center;
+      /* margin: 20px; */
+      border-radius: 6px;
+      padding: 80px 20px;
+      text-align: center;
+      color: white;
+      position: relative;
+      width: 1215px;
+      height: 391px;
+      margin-top: 20px;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      /* background: rgba(0,0,0,0.4); */
+      border-radius: 6px;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      margin-top: 200px;
+    }
+
+    .hero h1 {
+      margin-bottom: 10px;
+      font-size: 42px;
+    }
+
+    .hero p {
+      margin-bottom: 20px;
+      font-size: 19px;
+    }
+
+    .btn {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+      font-size: 20px;
+    }
+
+    .btn-primary {
+      background-color: #2f357e;
+      color: white;
+    }
+
+    .btn-secondary {
+      background-color: white;
+      color: black;
+      margin-left: 10px;
+    }
+
+    /* ===== CONTENT ===== */
+    .container {
+      padding: 20px 40px;
+    }
+
+    h2 {
+      color: #222;
+    }
+
+    .info-box {
+      padding: 15px;
+      border-radius: 4px;
+      font-size: 20px;
+      line-height: 2.5rem;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background-color: #353b7c;
+      color: white;
+      padding: 30px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: white;
+      margin: 0 125px;
+      font-size: 15px;
+      text-decoration: none;
+    }
+    /* ================= RESPONSIVE MEDIA QUERY ================= */
+
+/* -------- Tablet View -------- */
+@media (max-width: 900px) {
+
+  .header {
+    padding: 12px 20px;
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .nav-links a {
+    font-size: 16px;
+  }
+
+  .hero {
+    width: 100%;
+    height: auto;
+    padding: 60px 20px;
+    border-radius: 0;
+  }
+
+  .hero-content {
+    margin-top: 140px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero p {
+    font-size: 17px;
+  }
+
+  .btn {
+    font-size: 16px;
+    padding: 8px 16px;
+  }
+
+  .container {
+    padding: 20px;
+  }
+
+  footer a {
+    margin: 0 40px;
+  }
+}
+
+
+/* -------- Mobile View -------- */
+@media (max-width: 600px) {
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 15px;
+  }
+
+  .logo-text {
+    font-size: 18px;
+  }
+
+  .nav-links {
+    margin-top: 8px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .nav-links a {
+    font-size: 15px;
+  }
+
+  .hero {
+    width: 100%;
+    height: auto;
+    padding: 50px 15px;
+    border-radius: 0;
+  }
+
+  .hero-content {
+    margin-top: 100px;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .btn {
+    width: 100%;
+    margin: 6px 0;
+    font-size: 16px;
+  }
+
+  .btn-secondary {
+    margin-left: 0;
+  }
+
+  .container h2 {
+    font-size: 20px;
+  }
+
+  .info-box {
+    font-size: 16px;
+    line-height: 1.8rem;
+  }
+
+  footer {
+    padding: 20px;
+  }
+
+  footer a {
+    display: block;
+    margin: 8px 0;
+  }
+
+  footer p {
+    font-size: 13px;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+ <header class="header">
+
+  <div class="logo-area">
+    <!-- ICON -->
+    <svg width="30" height="30" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <rect x="3" y="4" width="6" height="6" fill="black"/>
+      <rect x="9" y="6" width="6" height="6" fill="black"/>
+      <!-- <rect x="15" y="10" width="6" height="6" fill="black"/> -->
+    </svg>
+
+    <span class="logo-text">G-E Portal</span>
+  </div>
+
+  <nav class="nav-links">
+    <a href="main.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="citizen login.html">
+  <button class="login-btn">Login</button>
+</a>
+
+  </nav>
+
+</header>
+
+
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Ration Card Services Portal</h1>
+      <p>Apply, track, and manage your ration card online.</p>
+     <a href="new registration.html">
+  <button class="btn btn-primary">Apply for New Ration Card</button>
+</a>
+
+<a href="track status.html">
+  <button class="btn btn-secondary">Check Application Status</button>
+</a>
+
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="container">
+    <h2>Eligibility and Required Documents</h2>
+    <div class="info-box">
+      To be eligible for a ration card, applicants must be residents of the state
+      and not possess any existing ration card. Required documents typically include
+      proof of residence (e.g., Aadhaar card, voter ID), proof of identity
+      (e.g., PAN card, passport), and a recent passport-sized photograph.
+    </div>
+
+    <h2 style="margin-top:30px;">Contact Us</h2>
+    <p style="font-size: 20px;">
+      For any queries or assistance, please contact our helpline at
+      1800-123-4567 or email us at
+      support@rationcard.gov.in.<br><br><br><br><br>
+    </p>
+
+    <div style="text-align:center; margin-top:20px;">
+   <a href="new registration.html">
+  <button class="btn btn-primary">Apply for New Ration Card</button>
+</a>
+
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <a href="#">Terms of Service</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Accessibility</a>
+    </div><br><br>
+    <p style="margin-top:10px; font-size:15px;">
+      © 2024 Ration Card Services. All rights reserved.
+    </p>
+  </footer>
+
+</body>
+</html>

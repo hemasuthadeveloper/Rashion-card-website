@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Citizen Login - GE Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+ font-family: 'Inter', sans-serif;
+}
+
+:root{
+  --primary:#3b3f8c;
+  --bg:#eef2f6;
+  --input-bg:#ffffff;
+  --border:#d5dbe3;
+  --text-muted:#7b8794;
+}
+
+body{
+  background:var(--bg);
+  color:#333;
+}
+
+/* ===== HEADER ===== */
+/* HEADER */
+.header {
+  background: #F7FAFC;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  box-shadow: 0 10px 8px rgba(38, 37, 37, 0.12);
+}
+
+/* LOGO */
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2f3a8f;
+}
+
+/* NAV */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+ font-size: 19px;
+}
+
+.login-btn {
+  background: #2f3a8f;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* ===== LOGIN BOX ===== */
+.main{
+  max-width:520px;
+  margin:70px auto;
+  text-align:center;
+}
+
+.main h2{
+  font-size:28px;
+  font-weight:600;
+  margin-bottom:30px;
+}
+
+/* ===== FORM ===== */
+.form-group{
+  text-align:left;
+  margin-bottom:18px;
+}
+
+label{
+  font-size:23px;
+  display:block;
+  margin-bottom:6px;
+  margin-left: -70px;
+}
+
+input{
+  width:130%;
+  height:50px;
+  padding:10px;
+  border-radius:8px;
+  border:1px solid var(--border);
+  background:var(--input-bg);
+  font-size:13px;
+  margin-left: -70px;
+}
+
+input::placeholder{
+  color:var(--text-muted);
+  margin-left: -70px;
+}
+
+/* ===== PASSWORD ROW ===== */
+.pass-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.forgot{
+  font-size:20px;
+  color:var(--primary);
+  text-decoration:none;
+  margin-left: 360px;
+}
+
+/* ===== LOGIN BUTTON ===== */
+.login-btn-main{
+  width:440px;
+  height:40px;
+  margin:25px auto 0;
+  display:block;
+  background:var(--primary);
+  color:#fff;
+  border:none;
+  border-radius:9px;
+  cursor:pointer;
+  font-size:24px;
+  margin-left: -70px;
+}
+
+/* ===== REGISTER TEXT ===== */
+.register-text{
+  margin-top:20px;
+  font-size:20px;
+  margin-left: -190px;
+}
+
+.register-text a{
+  color:var(--primary);
+  text-decoration:none;
+}
+
+/* ===== FOOTER ===== */
+/* FOOTER */
+ /* ===== FOOTER ===== */
+    footer {
+      background-color: #353b7c;
+      color: white;
+      padding: 30px;
+      text-align: center;
+      margin-top: 150px;
+
+    }
+    
+
+    footer a {
+      color: white;
+      margin: 0 125px;
+      font-size: 15px;
+      text-decoration: none;
+    }
+    /* ================= RESPONSIVE MEDIA QUERY ================= */
+
+/* Tablet View */
+@media (max-width: 900px) {
+
+  .header {
+    padding: 12px 20px;
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .nav-links a {
+    font-size: 16px;
+  }
+
+  .login-btn {
+    font-size: 16px;
+    padding: 6px 14px;
+  }
+
+  .main {
+    max-width: 100%;
+    margin: 40px 20px;
+  }
+
+  label {
+    margin-left: 0;
+    font-size: 18px;
+  }
+
+  input {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .forgot {
+    margin-left: 0;
+    font-size: 16px;
+  }
+
+  .login-btn-main {
+    width: 100%;
+    margin-left: 0;
+    font-size: 20px;
+  }
+
+  .register-text {
+    margin-left: 0;
+    font-size: 18px;
+    text-align: center;
+  }
+
+  footer a {
+    margin: 0 40px;
+  }
+}
+
+
+/* Mobile View */
+@media (max-width: 600px) {
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 15px;
+  }
+
+  .logo-text {
+    font-size: 18px;
+  }
+
+  .nav-links {
+    gap: 12px;
+    margin-top: 8px;
+    flex-wrap: wrap;
+  }
+
+  .main {
+    margin: 30px 14px;
+  }
+
+  .main h2 {
+    font-size: 22px;
+  }
+
+  label {
+    font-size: 16px;
+  }
+
+  input {
+    height: 45px;
+    font-size: 14px;
+  }
+
+  .forgot {
+    font-size: 14px;
+    text-align: right;
+    display: block;
+    margin-top: 5px;
+  }
+
+  .login-btn-main {
+    font-size: 18px;
+    height: 45px;
+  }
+
+  .register-text {
+    font-size: 16px;
+  }
+
+  footer {
+    padding: 20px;
+    margin-top: 60px;
+  }
+
+  footer a {
+    display: block;
+    margin: 8px 0;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+ <!-- NAVBAR -->
+ <header class="header">
+
+  <div class="logo-area">
+    <!-- ICON -->
+    <svg width="30" height="30" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <rect x="3" y="4" width="6" height="6" fill="black"/>
+      <rect x="9" y="6" width="6" height="6" fill="black"/>
+      <!-- <rect x="15" y="10" width="6" height="6" fill="black"/> -->
+    </svg>
+
+    <span class="logo-text">G-E Portal</span>
+  </div>
+
+  <nav class="nav-links">
+    <a href="main.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="citizen login.html">
+  <button class="login-btn">Login</button>
+</a>
+
+  </nav>
+</header>
+
+<div class="main">
+  <h2>Citizen Login</h2>
+
+  <div class="form-group">
+    <label>Mobile Number/User ID</label>
+    <input type="text" id="mobile" placeholder="Enter your mobile number or user ID" onclick="autoFillMobile()">
+  </div>
+
+  <div class="form-group">
+    <div class="pass-row">
+      <label>Password/OTP</label>
+      
+    </div>
+
+    <input type="password" id="password" placeholder="Enter your password or OTP" onclick="autoFillPassword()">
+    <a href="#" class="forgot">Forgot password?</a>
+  </div>
+
+ <a href="application detail.html">
+  <button class="login-btn-main">Login</button>
+</a>
+
+
+  <div class="register-text">
+    New user? <a href="#">Register</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<!-- FOOTER -->
+  <footer>
+    <div>
+      <a href="#">Terms of Service</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Accessibility</a>
+    </div><br><br>
+    <p style="margin-top:10px; font-size:15px;">
+      © 2024 Ration Card Services. All rights reserved.
+    </p>
+  </footer>
+
+
+<script>
+function autoFillMobile(){
+  let mobile = document.getElementById("mobile");
+  if(mobile.value === ""){
+    mobile.value = "9876543210";
+  }
+}
+
+function autoFillPassword(){
+  let password = document.getElementById("password");
+  if(password.value === ""){
+    password.type = "text"; // show password
+    password.value = "Password@123";
+  }
+}
+
+function login(){
+  alert("Login Button Clicked!");
+}
+</script>
+
+</body>
+</html>

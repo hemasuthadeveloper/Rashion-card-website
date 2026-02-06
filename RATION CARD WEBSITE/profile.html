@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Your Profile - G E Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: Inter, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #eef3f9;
+}
+
+/* ===== HEADER ===== */
+/* HEADER */
+.header {
+  background: #F7FAFC;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  box-shadow: 0 10px 8px rgba(38, 37, 37, 0.12);
+}
+
+/* LOGO */
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2f3a8f;
+}
+
+/* NAV */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+ font-size: 19px;
+}
+
+.login-btn {
+  background: #2f3a8f;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+
+/* ===== PROFILE SECTION ===== */
+.profile-container{
+  width:100%;
+  min-height:70vh;
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  padding-top:40px;
+}
+
+.profile-box{
+  width:420px;
+  text-align:center;
+}
+
+.profile-box h2{
+  margin-bottom:25px;
+  font-size:22px;
+}
+
+/* ===== FORM ===== */
+.form-group{
+  text-align:left;
+  margin-bottom:15px;
+   box-shadow: 0 10px 8px rgba(38, 37, 37, 0.12);
+}
+
+label{
+  font-size:13px;
+  display:block;
+  margin-bottom:6px;
+}
+
+input{
+  width:100%;
+  padding:10px;
+  border-radius:5px;
+  border:1px solid #ccc;
+  background:#ffffff;
+  font-size:14px;
+}
+
+/* ===== BUTTON ===== */
+.update-btn{
+  margin-top:10px;
+  padding:8px 16px;
+  border:none;
+  border-radius:4px;
+  cursor:pointer;
+  font-size:13px;
+  margin-left: 300px;
+  background-color: #353b7c;
+  color: #eef3f9;
+}
+
+/* FOOTER */
+/* ===== FOOTER ===== */
+/* FOOTER */
+ /* ===== FOOTER ===== */
+    footer {
+      background-color: #353b7c;
+      color: white;
+      padding: 30px;
+      text-align: center;
+      margin-top: 140px;
+
+    }
+
+    footer a {
+      color: white;
+      margin: 0 125px;
+      font-size: 15px;
+      text-decoration: none;
+    }
+    /* ================= TABLET VIEW ================= */
+@media (max-width: 900px) {
+
+  /* Navbar */
+  .header {
+    padding: 12px 20px;
+  }
+
+  .logo-text {
+    font-size: 18px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 16px;
+  }
+
+  .login-btn {
+    font-size: 15px;
+    padding: 7px 14px;
+  }
+
+  /* Profile Box */
+  .profile-box {
+    width: 90%;
+  }
+
+  .profile-box h2 {
+    font-size: 20px;
+  }
+
+  /* Button */
+  .update-btn {
+    margin-left: 0;
+    width: 100%;
+    font-size: 15px;
+    height: 40px;
+  }
+
+  /* Footer */
+  footer a {
+    margin: 0 40px;
+    font-size: 14px;
+  }
+}
+
+
+/* ================= MOBILE VIEW ================= */
+@media (max-width: 600px) {
+
+  /* Navbar */
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 15px;
+  }
+
+  .logo-area {
+    margin-bottom: 8px;
+  }
+
+  .logo-text {
+    font-size: 16px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+
+  .login-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Profile Section */
+  .profile-container {
+    padding-top: 20px;
+  }
+
+  .profile-box {
+    width: 100%;
+    padding: 0 15px;
+  }
+
+  .profile-box h2 {
+    font-size: 18px;
+  }
+
+  /* Inputs */
+  input {
+    font-size: 13px;
+    padding: 9px;
+  }
+
+  /* Update Button */
+  .update-btn {
+    width: 100%;
+    margin-left: 0;
+    font-size: 15px;
+    height: 42px;
+  }
+
+  /* Footer */
+  footer {
+    padding: 20px 12px;
+    margin-top: 60px;
+  }
+
+  footer a {
+    display: block;
+    margin: 6px 0;
+    font-size: 14px;
+  }
+
+  footer p {
+    font-size: 13px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<!-- HEADER -->
+ <!-- NAVBAR -->
+ <header class="header">
+
+  <div class="logo-area">
+    <!-- ICON -->
+    <svg width="30" height="30" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <rect x="3" y="4" width="6" height="6" fill="black"/>
+      <rect x="9" y="6" width="6" height="6" fill="black"/>
+      <!-- <rect x="15" y="10" width="6" height="6" fill="black"/> -->
+    </svg>
+
+    <span class="logo-text">G-E Portal</span>
+  </div>
+
+  <nav class="nav-links">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+    <button class="login-btn">Login</button>
+  </nav>
+
+</header>
+
+<!-- PROFILE -->
+<div class="profile-container">
+  <div class="profile-box">
+    <h2>Your Profile</h2>
+
+    <div class="form-group">
+      <label>Full Name</label>
+      <input type="text" value="Priya Sharma">
+    </div>
+
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" placeholder="">
+    </div>
+
+    <div class="form-group">
+      <label>Phone Number</label>
+      <input type="text" value="9368587452">
+    </div>
+
+    <div class="form-group">
+      <label>Aadhaar Number</label>
+      <input type="text" value="6363 6965 5623">
+    </div>
+
+    <button class="update-btn">Update Profile</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<!-- FOOTER -->
+  <footer>
+    <div>
+      <a href="#">Terms of Service</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Accessibility</a>
+    </div><br><br>
+    <p style="margin-top:10px; font-size:15px;">
+      © 2024 Ration Card Services. All rights reserved.
+    </p>
+  </footer>
+
+</body>
+</html>

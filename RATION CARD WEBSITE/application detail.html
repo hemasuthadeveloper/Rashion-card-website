@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G Portal</title>
+
+<style>
+* {
+  box-sizing: border-box;
+ font-family: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #eef3f9;
+}
+
+/* ===== HEADER ===== */
+/* HEADER */
+.header {
+  background: #F7FAFC;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  box-shadow: 0 10px 8px rgba(38, 37, 37, 0.12);
+}
+
+/* LOGO */
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2f3a8f;
+}
+
+/* NAV */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+ font-size: 19px;
+}
+
+.login-btn {
+  background: #2f3a8f;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+
+/* STEP BAR */
+.steps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 45px 0 35px;
+  position: relative;
+}
+
+.steps::before {
+  content: "";
+  width: 900px;
+  height: 4px;
+  background: white;
+  position: absolute;
+}
+
+.step {
+  width: 62px;
+  height: 62px;
+  background: #2f3a8f;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  margin: 0 125px;
+  z-index: 2;
+  object-fit: cover;
+}
+
+/* FORM CONTAINER */
+.container {
+  width: 520px;
+  margin: auto;
+}
+
+h3 {
+  font-size: 28px;
+  margin-bottom: 18px;
+  margin-left: -220px;
+}
+
+/* LABEL */
+label {
+  display: block;
+  font-size: 20px;
+  margin-bottom: 6px;
+  color: #333;
+  margin-left: -100px;
+  
+}
+
+/* INPUT */
+input {
+  width: 130%;
+  height: 50px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #cbd6ea;
+  background: #f8fbff;
+  font-size: 13px;
+  margin-bottom: 14px;
+ margin-left: -100px;
+}
+
+/* GENDER SELECT */
+.gender-box {
+  background: #f8fbff;
+  border: 1px solid #cbd6ea;
+  border-radius: 6px;
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  cursor: pointer;
+  margin-left: -100px;
+  width: 130%;
+}
+
+.arrow {
+  font-size: 16px;
+  color: #4a6fb8;
+  transition: 0.3s;
+}
+
+/* OPTIONS */
+.gender-options {
+  display: none;
+  margin-top: 10px;
+  margin-left: -100px;
+  width: 110%;
+}
+.gender-option {
+  background: white;
+  border: 1px solid #cbd6ea;
+  padding: 12px 14px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  
+}
+
+.gender-option input {
+  accent-color: #2f3a8f;
+}
+.gender-option {
+  background: white;
+  border: 1px solid #cbd6ea;
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin-bottom: 12px;
+
+  display: flex;
+  align-items: center; /* FIX ALIGN */
+  gap: 12px; /* SPACE BETWEEN RADIO & TEXT */
+}
+
+.gender-option input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  margin: 0; /* REMOVE DEFAULT MARGIN */
+  accent-color: #2f3a8f;
+}
+
+.gender-option span {
+  font-size: 14px;
+}
+
+
+/* BUTTON */
+.next-btn {
+  display: block;
+  margin: 30px auto 0;
+  background: #2f3a8f;
+  color: white;
+  border: none;
+  padding: 7px 22px;
+  border-radius: 5px;
+  font-size: 23px;
+  cursor: pointer;
+  margin-left: 420px;
+}
+
+/* ===== FOOTER ===== */
+/* FOOTER */
+ /* ===== FOOTER ===== */
+    footer {
+      background-color: #353b7c;
+      color: white;
+      padding: 30px;
+      text-align: center;
+      margin-top: 150px;
+
+    }
+
+    footer a {
+      color: white;
+      margin: 0 125px;
+      font-size: 15px;
+      text-decoration: none;
+    }
+    /* ================= RESPONSIVE MEDIA QUERY ================= */
+
+/* Tablet View */
+@media (max-width: 900px) {
+
+  .header {
+    padding: 12px 20px;
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .nav-links a {
+    font-size: 16px;
+  }
+
+  .login-btn {
+    font-size: 16px;
+    padding: 6px 14px;
+  }
+
+  .steps::before {
+    width: 100%;
+  }
+
+  .step {
+    margin: 0 50px;
+    width: 55px;
+    height: 55px;
+  }
+
+  .container {
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  h3 {
+    margin-left: 0;
+    text-align: left;
+  }
+
+  label,
+  input,
+  .gender-box,
+  .gender-options {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  input {
+    width: 100%;
+  }
+
+  .next-btn {
+    margin-left: 0;
+    width: 100%;
+    font-size: 18px;
+  }
+
+  footer a {
+    margin: 0 40px;
+  }
+}
+
+
+/* Mobile View */
+@media (max-width: 600px) {
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 15px;
+  }
+
+  .logo-text {
+    font-size: 18px;
+  }
+
+  .nav-links {
+    gap: 12px;
+    margin-top: 8px;
+    flex-wrap: wrap;
+  }
+
+  .steps {
+    margin: 25px 0 20px;
+  }
+
+  .step {
+    width: 45px;
+    height: 45px;
+    font-size: 14px;
+    margin: 0 18px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  label {
+    font-size: 16px;
+  }
+
+  input {
+    font-size: 14px;
+    width: 100%;
+    height: 45px;
+  }
+
+  .gender-box {
+    font-size: 14px;
+    width: 100%;
+  }
+
+  .gender-option span {
+    font-size: 14px;
+  }
+
+  .next-btn {
+    width: 100%;
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  footer {
+    padding: 20px;
+    margin-top: 60px;
+  }
+
+  footer a {
+    display: block;
+    margin: 8px 0;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+ <!-- NAVBAR -->
+ <header class="header">
+
+  <div class="logo-area">
+    <!-- ICON -->
+    <svg width="30" height="30" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <rect x="3" y="4" width="6" height="6" fill="black"/>
+      <rect x="9" y="6" width="6" height="6" fill="black"/>
+      <!-- <rect x="15" y="10" width="6" height="6" fill="black"/> -->
+    </svg>
+
+    <span class="logo-text">G-E Portal</span>
+  </div>
+
+ <nav class="nav-links">
+    <a href="main.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="citizen login.html">
+  <button class="login-btn">Login</button>
+</a>
+
+  </nav>
+
+</header>
+<!-- STEPS -->
+<div class="steps">
+  <div class="step">1</div>
+  <div class="step">2</div>
+  <div class="step">3</div>
+  <div class="step">4</div>
+</div><br><br>
+
+<!-- FORM -->
+<div class="container">
+
+  <h3>Applicant Details</h3>
+
+  <label>Name</label>
+  <input type="text" value="Priya Sharma">
+
+  <label>Gender</label>
+
+<div class="gender-box">
+  <span id="genderText">Female</span>
+  <span class="arrow" id="arrow" onclick="toggleGender()">˅</span>
+</div>
+
+<div class="gender-options" id="genderOptions">
+
+  <div class="gender-option" onclick="selectGender('Male')">
+    <input type="radio" name="gender">
+    <span>Male</span>
+  </div>
+
+  <div class="gender-option" onclick="selectGender('Female')">
+    <input type="radio" name="gender" checked>
+    <span>Female</span>
+  </div>
+
+</div><br>
+
+
+  <label>Date of Birth</label>
+  <input type="text" value="26-06-1997"><br>
+
+  <label>Aadhaar Number</label>
+  <input type="text" value="6383 8545 6954"><br>
+
+  <label>Mobile Number</label>
+  <input type="text" value="9361486575"><br>
+
+  <button class="next-btn" onclick="window.location.href='address.html'">
+  Next
+</button>
+
+
+</div>
+
+<!-- FOOTER -->
+<!-- FOOTER -->
+  <footer>
+    <div>
+      <a href="#">Terms of Service</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Accessibility</a>
+    </div><br><br>
+    <p style="margin-top:10px; font-size:15px;">
+      © 2024 Ration Card Services. All rights reserved.
+    </p>
+  </footer>
+
+<script>
+function toggleGender() {
+  let options = document.getElementById("genderOptions");
+  let arrow = document.getElementById("arrow");
+
+  if (options.style.display === "block") {
+    options.style.display = "none";
+    arrow.style.transform = "rotate(0deg)";
+  } else {
+    options.style.display = "block";
+    arrow.style.transform = "rotate(180deg)";
+  }
+}
+
+function selectGender(value) {
+  document.getElementById("genderText").innerText = value;
+  document.getElementById("genderOptions").style.display = "none";
+}
+</script>
+
+</body>
+</html>

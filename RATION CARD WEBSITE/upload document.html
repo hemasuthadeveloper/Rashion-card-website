@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upload Documents</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: Inter, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #eef3f9;
+}
+
+/* ===== HEADER ===== */
+/* HEADER */
+.header {
+  background: #F7FAFC;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  box-shadow: 0 10px 8px rgba(38, 37, 37, 0.12);
+}
+
+/* LOGO */
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2f3a8f;
+}
+
+/* NAV */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+ font-size: 19px;
+}
+
+.login-btn {
+  background: #2f3a8f;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* STEP BAR */
+.steps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 45px 0 35px;
+  position: relative;
+}
+
+.steps::before {
+  content: "";
+  width: 900px;
+  height: 4px;
+  background: white;
+  position: absolute;
+}
+
+.step {
+  width: 62px;
+  height: 62px;
+  background: #2f3a8f;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  margin: 0 125px;
+  z-index: 2;
+  object-fit: cover;
+}
+/* CONTAINER */
+.container {
+  width: 780px;
+  margin: 40px auto;
+}
+
+h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  margin-left: -100px;
+}
+
+p {
+  color: black;
+  font-size: 16px;
+  margin-bottom: 20px;
+   margin-left: -100px;
+}
+
+/* DOCUMENT CARD */
+.doc-card {
+  background: #f9fcff;
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #dbe3f1;
+  box-shadow: 0 9px 8px rgba(0,0,0,0.15);
+   margin-left: -100px;
+   width: 1000px;
+}
+
+/* LEFT SECTION */
+.doc-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.doc-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #eef3f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+}
+
+.doc-text strong {
+  font-size: 16px;
+  display: block;
+}
+
+.doc-text span {
+  font-size: 14px;
+  color: #557aa8;
+}
+
+/* UPLOAD BUTTON */
+.upload-btn {
+  background: #eef3f9;
+  border: 1px solid #cbd6ea;
+  padding: 8px 22px;
+  border-radius: 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* UPLOADED STATE */
+.upload-btn.uploaded {
+  background: #2f3a8f;
+  color: white;
+  border-color: #2f3a8f;
+  box-shadow: 0 3px 8px rgba(47,58,143,0.4);
+}
+/* ////////// */
+.action-buttons{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+/* Previous Button */
+.prev-btn{
+  background: #eef3f9;
+  color: black;
+  border: 1px solid #cbd6ea;
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-left: -80px;
+  margin-top: 100px;
+   box-shadow: 0 13px 12px rgba(36, 36, 37, 0.35);
+}
+
+.prev-btn:hover{
+  background: #e1e8f5;
+}
+
+/* Submit Button */
+.submit-btn{
+  background: #2f3a8f;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 13px 12px rgba(47, 58, 143, 0.35);
+  transition: 0.3s ease;
+  margin-top: 100px;
+ text-align: end;
+ 
+}
+
+.submit-btn:hover{
+  background: #24307a;
+  transform: translateY(-2px);
+}
+/* ===== FOOTER ===== */
+/* FOOTER */
+ /* ===== FOOTER ===== */
+    footer {
+      background-color: #353b7c;
+      color: white;
+      padding: 30px;
+      text-align: center;
+      margin-top: 150px;
+
+    }
+
+    footer a {
+      color: white;
+      margin: 0 125px;
+      font-size: 15px;
+      text-decoration: none;
+    }
+    /* ================= TABLET VIEW ================= */
+@media (max-width: 1000px) {
+
+  .container {
+    width: 95%;
+    margin: 30px auto;
+  }
+
+  .doc-card {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  h2, p {
+    margin-left: 0;
+  }
+
+  .steps::before {
+    width: 80%;
+  }
+
+  .step {
+    margin: 0 70px;
+  }
+
+  .prev-btn {
+    margin-left: 0;
+  }
+}
+
+
+/* ================= MOBILE VIEW ================= */
+@media (max-width: 600px) {
+
+  /* HEADER */
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 16px;
+  }
+
+  .logo-text {
+    font-size: 18px;
+    margin-bottom: 6px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 15px;
+  }
+
+  .login-btn {
+    width: 100%;
+  }
+
+  /* STEP BAR */
+  .steps {
+    margin: 20px 0;
+  }
+
+  .steps::before {
+    width: 75%;
+  }
+
+  .step {
+    width: 45px;
+    height: 45px;
+    font-size: 13px;
+    margin: 0 35px;
+  }
+
+  /* MAIN CONTAINER */
+  .container {
+    width: 100%;
+    padding: 0 16px;
+    margin-top: 20px;
+  }
+
+  h2 {
+    font-size: 20px;
+    margin-left: 0;
+  }
+
+  p {
+    font-size: 15px;
+    margin-left: 0;
+  }
+
+  /* DOCUMENT CARDS */
+  .doc-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+    margin-left: 0;
+    padding: 14px;
+  }
+
+  .doc-left {
+    gap: 10px;
+  }
+
+  .doc-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .upload-btn {
+    width: 100%;
+    text-align: center;
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  /* BUTTONS */
+  .action-buttons {
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 25px;
+  }
+
+  .prev-btn,
+  .submit-btn {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 0;
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  /* FOOTER */
+  footer {
+    padding: 20px 12px;
+    margin-top: 60px;
+  }
+
+  footer a {
+    display: block;
+    margin: 6px 0;
+    font-size: 14px;
+  }
+
+  footer p {
+    font-size: 13px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+  <!-- HEADER -->
+ <!-- NAVBAR -->
+ <header class="header">
+
+  <div class="logo-area">
+    <!-- ICON -->
+    <svg width="30" height="30" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <rect x="3" y="4" width="6" height="6" fill="black"/>
+      <rect x="9" y="6" width="6" height="6" fill="black"/>
+      <!-- <rect x="15" y="10" width="6" height="6" fill="black"/> -->
+    </svg>
+
+    <span class="logo-text">G-E Portal</span>
+  </div>
+
+ <nav class="nav-links">
+    <a href="main.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="citizen login.html">
+  <button class="login-btn">Login</button>
+</a>
+
+  </nav>
+
+</header>
+<!-- STEPS -->
+<div class="steps">
+  <div class="step">1</div>
+  <div class="step">2</div>
+  <div class="step">3</div>
+  <div class="step">4</div>
+</div><br><br>
+
+<div class="container">
+
+<h2>Upload Documents</h2>
+<p>Please upload the required documents to complete your application.Ensure All Documents are clear and legible</p>
+
+<!-- Aadhaar -->
+ <h2>Required Documents</h2>
+<div class="doc-card">
+  <div class="doc-left">
+    <div class="doc-icon">📄</div>
+    <div class="doc-text">
+      <strong>Aadhaar Card</strong>
+      <span>Upload a clear copy of your Aadhaar card.</span>
+    </div>
+  </div>
+  <button class="upload-btn">Upload</button>
+  <input type="file" hidden>
+</div>
+
+<!-- Address Proof -->
+<div class="doc-card">
+  <div class="doc-left">
+    <div class="doc-icon">📄</div>
+    <div class="doc-text">
+      <strong>Address Proof</strong>
+      <span>Upload proof of your current address.</span>
+    </div>
+  </div>
+  <button class="upload-btn">Upload</button>
+  <input type="file" hidden>
+</div>
+
+<!-- Income Certificate -->
+<div class="doc-card">
+  <div class="doc-left">
+    <div class="doc-icon">📄</div>
+    <div class="doc-text">
+      <strong>Income Certificate</strong>
+      <span>Upload income certificate issued by authority.</span>
+    </div>
+  </div>
+  <button class="upload-btn">Upload</button>
+  <input type="file" hidden>
+</div>
+
+<!-- Passport Photo -->
+<div class="doc-card">
+  <div class="doc-left">
+    <div class="doc-icon">📄</div>
+    <div class="doc-text">
+      <strong>Passport Photo</strong>
+      <span>Upload a recent passport-size photo.</span>
+    </div>
+  </div>
+  <button class="upload-btn">Upload</button>
+  <input type="file" hidden>
+</div>
+
+<!-- Marriage Certificate -->
+<div class="doc-card">
+  <div class="doc-left">
+    <div class="doc-icon">📄</div>
+    <div class="doc-text">
+      <strong>Marriage Certificate</strong>
+      <span>Upload your marriage certificate.</span>
+    </div>
+  </div>
+  <button class="upload-btn">Upload</button>
+  <input type="file" hidden>
+</div>
+<div class="action-buttons">
+  <button class="prev-btn" type="button" onclick="window.location.href='familydetails.html'">
+  Previous
+</button>
+
+<button class="submit-btn" type="button" onclick="window.location.href='review and submit.html'">
+  Submit Application
+</button>
+
+</div>
+</div>
+<!-- FOOTER -->
+<!-- FOOTER -->
+  <footer>
+    <div>
+      <a href="#">Terms of Service</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Accessibility</a>
+    </div><br><br>
+    <p style="margin-top:10px; font-size:15px;">
+      © 2024 Ration Card Services. All rights reserved.
+    </p>
+  </footer>
+
+
+<script>
+document.querySelectorAll(".doc-card").forEach(card => {
+  const button = card.querySelector(".upload-btn");
+  const input = card.querySelector("input");
+
+  button.addEventListener("click", () => {
+    input.click();
+  });
+
+  input.addEventListener("change", () => {
+    if (input.files.length > 0) {
+      button.textContent = "Uploaded";
+      button.classList.add("uploaded");
+    }
+  });
+});
+</script>
+
+</body>
+</html>

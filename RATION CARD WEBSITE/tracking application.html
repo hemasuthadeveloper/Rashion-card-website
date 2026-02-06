@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>G-E Portal - Tracking Applications</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: Inter, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #eef3f9;
+}
+
+/* ===== HEADER ===== */
+/* HEADER */
+.header {
+  background: #F7FAFC;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  box-shadow: 0 10px 8px rgba(38, 37, 37, 0.12);
+}
+
+/* LOGO */
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2f3a8f;
+}
+
+/* NAV */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+ font-size: 19px;
+}
+
+.login-btn {
+  background: #2f3a8f;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* MAIN CONTENT */
+.container {
+  max-width: 900px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+
+
+/* IMAGE */
+.hero-img {
+ width: 592px;
+    height: 426px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  object-fit: cover;
+}
+
+/* TEXT */
+h2 {
+  margin-top: 10px;
+  font-size: 26px;
+}
+
+p {
+  color: #555;
+  margin-top: 8px;
+  line-height: 1.6;
+  font-size: 20px;
+}
+
+/* INPUT */
+label {
+  display: block;
+  margin-top: 25px;
+  text-align: left;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+/* BUTTONS */
+.buttons {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.track-btn {
+  background: #2e358b;
+  color: white;
+   box-shadow: 0 10px 8px rgba(38, 37, 37, 0.12);
+}
+
+.dashboard-btn {
+  background: #e5e7eb;
+   box-shadow: 0 10px 8px rgba(38, 37, 37, 0.12);
+}
+/* ===== FOOTER ===== */
+/* FOOTER */
+ /* ===== FOOTER ===== */
+    footer {
+      background-color: #353b7c;
+      color: white;
+      padding: 30px;
+      text-align: center;
+      margin-top: 100px;
+
+    }
+
+    footer a {
+      color: white;
+      margin: 0 125px;
+      font-size: 15px;
+      text-decoration: none;
+    }
+footer p{
+  color: #ffffff;
+  font-size: 15px;
+  margin-top: 10px;
+}
+/* ================= TABLET VIEW ================= */
+@media (max-width: 1000px) {
+
+  .container {
+    width: 90%;
+    margin: 40px auto;
+  }
+
+  .hero-img {
+    width: 100%;
+    height: auto;
+  }
+
+  footer a {
+    margin: 0 40px;
+  }
+}
+
+
+/* ================= MOBILE VIEW ================= */
+@media (max-width: 600px) {
+
+  /* HEADER */
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 16px;
+  }
+
+  .logo-text {
+    font-size: 18px;
+    margin-bottom: 6px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 15px;
+  }
+
+  .login-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* MAIN CONTAINER */
+  .container {
+    width: 100%;
+    margin: 30px auto;
+    padding: 0 16px;
+  }
+
+  /* IMAGE */
+  .hero-img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  /* TEXT */
+  h2 {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  /* INPUT */
+  label {
+    font-size: 15px;
+  }
+
+  input {
+    font-size: 14px;
+  }
+
+  /* BUTTONS */
+  .buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  button {
+    width: 100%;
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  /* FOOTER */
+  footer {
+    padding: 20px 12px;
+    margin-top: 60px;
+  }
+
+  footer a {
+    display: block;
+    margin: 6px 0;
+    font-size: 14px;
+  }
+
+  footer p {
+    font-size: 13px;
+  }
+}
+
+
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+ <!-- NAVBAR -->
+ <header class="header">
+
+  <div class="logo-area">
+    <!-- ICON -->
+    <svg width="30" height="30" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <rect x="3" y="4" width="6" height="6" fill="black"/>
+      <rect x="9" y="6" width="6" height="6" fill="black"/>
+      <!-- <rect x="15" y="10" width="6" height="6" fill="black"/> -->
+    </svg>
+
+    <span class="logo-text">G-E Portal</span>
+  </div>
+
+ <nav class="nav-links">
+    <a href="main.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="citizen login.html">
+  <button class="login-btn">Login</button>
+</a>
+
+  </nav>
+
+</header>
+
+<div class="container">
+  <div class="card">
+
+    <img src="girl image.png" class="hero-img">
+
+    <h2>Tracking Applications</h2>
+
+    <p>
+      Your application for a new ration card has been successfully submitted.
+      Please keep the following application number for tracking purposes.
+    </p>
+
+    <label>Application Number</label>
+    <input type="text" value="UCS20060545875621" readonly>
+
+    <div class="buttons">
+      <button class="track-btn" onclick="window.location.href='track status.html'">
+  Track Application Status
+</button>
+
+<button class="dashboard-btn" onclick="window.location.href='dashboard.html'">
+  Go to Dashboard
+</button>
+
+    </div>
+
+  </div>
+</div>
+<!-- FOOTER -->
+<!-- FOOTER -->
+  <footer>
+    <div>
+      <a href="#">Terms of Service</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Accessibility</a>
+    </div><br><br>
+    <p style="margin-top:10px; font-size:15px;">
+      © 2024 Ration Card Services. All rights reserved.
+    </p>
+  </footer>
+
+
+<script>
+function trackStatus() {
+  alert("Tracking Application Status...");
+}
+
+function goDashboard() {
+  window.location.href = "dashboard.html";
+}
+</script>
+
+</body>
+</html>
